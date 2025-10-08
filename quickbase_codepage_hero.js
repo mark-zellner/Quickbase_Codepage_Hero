@@ -1,4 +1,3 @@
-
 //CLIENT
 //The client object represents the Quickbase realm you will be interacting with.
 
@@ -614,3 +613,7 @@ function parseXmlToJsonObject(xmlString) {
 
     return result;
 }
+
+
+// Export client class to global window object
+window.client = client;
